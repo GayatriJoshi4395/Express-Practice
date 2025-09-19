@@ -1,0 +1,23 @@
+{
+  "name": "express-practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GayatriJoshi4395/Express-Practice.git"
+  },
+  "author": "Gayatri",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/GayatriJoshi4395/Express-Practice/issues"
+  },
+  "homepage": "https://github.com/GayatriJoshi4395/Express-Practice#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
